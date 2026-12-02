@@ -57,7 +57,7 @@
 
 ```bash
 # 1. Клонируйте репозиторий
-git clone https://github.com/yourname/book-tracker.git
+git clone https://github.com/Maxor-v/book-tracker.git
 cd book-tracker
 
 # 2. (опционально) Виртуальное окружение
